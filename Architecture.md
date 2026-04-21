@@ -1,5 +1,3 @@
-# Architecture
-
 ## High-level structure
 
 This CMS splits responsibilities between:
