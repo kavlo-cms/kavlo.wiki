@@ -1,5 +1,3 @@
-# CMS Wiki
-
 This wiki explains how the CMS works from setup through runtime, content editing, extensibility, and operations. It is written from the codebase, not from assumptions about a typical Laravel app.
 
 ## What this CMS is
