@@ -1,5 +1,3 @@
-# Blocks
-
 ## Block sources
 
 Blocks are discovered from two places:
