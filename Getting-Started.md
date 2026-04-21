@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Stack
 
 - PHP 8.3+
