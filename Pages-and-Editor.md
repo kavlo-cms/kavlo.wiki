@@ -1,5 +1,3 @@
-# Pages and Editor
-
 ## Page model
 
 Pages are stored in `App\Models\Page`.
