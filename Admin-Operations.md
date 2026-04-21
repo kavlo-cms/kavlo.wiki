@@ -1,5 +1,3 @@
-# Admin Operations
-
 ## Overview
 
 The admin exposes operational features well beyond page editing. Most of them follow the same pattern:
