@@ -1,5 +1,3 @@
-# Data and Integrations
-
 ## DataHub overview
 
 The CMS exposes a DataHub-oriented view of structured content through `App\Services\DataHubRegistry` and the admin dashboard at `App\Http\Controllers\Admin\DataHubController`.
